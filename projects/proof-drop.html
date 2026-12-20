@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof Drop · Srinivas K M</title>
+<meta name="description" content="A private, local-AI document proofreader. It runs on your own LLM, so your documents never leave your machine.">
+<meta name="author" content="Srinivas K M">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://srinivas-km.vercel.app/projects/proof-drop">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srinivas K M">
+<meta property="og:title" content="Proof Drop · Srinivas K M">
+<meta property="og:description" content="A private, local-AI document proofreader. It runs on your own LLM, so your documents never leave your machine.">
+<meta property="og:url" content="https://srinivas-km.vercel.app/projects/proof-drop">
+<meta property="og:image" content="https://srinivas-km.vercel.app/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Proof Drop · Srinivas K M">
+<meta name="twitter:description" content="A private, local-AI document proofreader. It runs on your own LLM, so your documents never leave your machine.">
+<meta name="twitter:image" content="https://srinivas-km.vercel.app/assets/img/og-image.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Proof Drop", "description": "A private, local-AI document proofreader. It runs on your own LLM, so your documents never leave your machine.", "author": {"@type": "Person", "name": "Srinivas K M", "url": "https://srinivas-km.vercel.app"}, "keywords": "FastAPI (async), React 19, TypeScript, Supabase Auth, Postgres RLS, LanguageTool, Ollama, OpenRouter, Docker, GitHub Actions", "url": "https://srinivas-km.vercel.app/projects/proof-drop"}</script>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ring" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html"><img src="../assets/img/avatar-96.webp" alt="" width="26" height="26">Srinivas</a>
+  <a class="opt" href="../index.html#work">Work</a><a class="opt" href="../index.html#experience">Experience</a><a class="opt" href="../index.html#about">About</a>
+  <a class="hire" href="../index.html#contact">Let's talk</a>
+</nav>
+<main id="main">
+<header class="case-hero" id="top"><div class="wrap">
+  <a class="back" href="../index.html#work"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> All work</a>
+  <p class="label">Open source · Local AI · Personal project</p>
+  <h1>Proof Drop</h1>
+  <p class="lede">A private, local-AI document proofreader. It runs on your own LLM, so your documents never leave your machine.</p>
+  <div class="facts"><div><small>Role</small>Solo builder</div><div><small>Type</small>Personal project</div><div><small>Runs on</small>Your own LLM</div><div><small>Ships as</small>One Docker image</div></div>
+</div></header>
+<div class="cover reveal" style="background:#f1592a;color:#ffffff" aria-hidden="true"><span>Proof Drop · Open source · Local AI</span><b>¶</b></div>
+<div class="case-body"><div class="wrap"><div class="grid">
+  <aside><p class="label">On this page</p><ul><li><a href="#s0">What it does</a></li><li><a href="#s1">How it works</a></li><li><a href="#s2">Shipping it</a></li><li><a href="#stack">Stack</a></li></ul></aside>
+  <div>
+    <section id="s0" class="reveal"><h2>What it does</h2><ul class="pts"><li>Proofreads documents with any user&#x27;s own local LLM (Ollama or any OpenAI-compatible server), with optional cloud models via OpenRouter.</li><li>Preserves formatting for DOCX, TXT and MD, with per-edit review, confidence scores and change reports.</li></ul></section><section id="s1" class="reveal"><h2>How it works</h2><ul class="pts"><li>Combines rule-based checks from LanguageTool with a model-agnostic LLM layer, in an async FastAPI backend secured with Supabase Auth and Postgres row-level security.</li><li>The React 19 + TypeScript frontend offers AI Copilot, Assistant and Autopilot modes, and an in-browser DOCX engine verifies file integrity after each change.</li></ul></section><section id="s2" class="reveal"><h2>Shipping it</h2><ul class="pts"><li>Packaged as a single self-hostable Docker image with health checks, GitHub Actions CI, scripted deployment and automated coding-standard enforcement.</li></ul></section>
+    <section id="stack" class="reveal"><h2>Stack</h2><ul class="chips"><li>FastAPI (async)</li><li>React 19</li><li>TypeScript</li><li>Supabase Auth</li><li>Postgres RLS</li><li>LanguageTool</li><li>Ollama</li><li>OpenRouter</li><li>Docker</li><li>GitHub Actions</li></ul></section>
+    <p class="note">Personal project. More of my code is on <a href="https://github.com/srini1812" target="_blank" rel="noopener">GitHub</a>.</p>
+    <nav class="next" aria-label="More projects">
+      <a href="rm-copilot.html"><small>← Previous</small><b>RM Copilot</b></a>
+      <a class="r" href="notiflow.html"><small>Next →</small><b>Notiflow</b></a>
+    </nav>
+  </div>
+</div></div></div>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+  <div class="who"><img src="../assets/img/avatar.webp" alt="" width="64" height="64" loading="lazy"><p class="label">Contact · Srinivas K M</p></div>
+  <h2>Let's build<br>something <em class="s accent">great.</em></h2>
+  <div class="bar"><a class="go magnetic" href="mailto:hello@example.com">Get in touch</a></div>
+  <a class="bigl" href="mailto:hello@example.com">hello@example.com</a>
+  <a class="bigl dim" href="tel:+910000000000">+91 00000 00000</a>
+  <div class="btns">
+    <a class="btn" href="https://www.linkedin.com/in/srinivas-k-m" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.850 3.37-1.85 3.6 0 4.270 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
+    <a class="btn" href="https://github.com/srini1812" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+    <a class="btn" href="../Srinivas_K_M.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg>Résumé (PDF)</a>
+    <button class="btn" type="button" data-copy="hello@example.com">Copy email</button>
+  </div>
+  <div class="meta">
+    <div><small>©</small><span data-year>2026</span> Srinivas K M</div>
+    <div><small>Based in</small>Chennai, India</div>
+    <div><small>Back to</small><a href="#top">Top ↑</a></div>
+    <div><small>Socials</small><nav aria-label="Social"><a href="https://github.com/srini1812" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/srinivas-k-m" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:hello@example.com">Email</a></nav></div>
+  </div>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
